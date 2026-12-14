@@ -93,7 +93,7 @@ Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin
 ## Postman Test Ekran Görüntüleri
 
 ### 1. Yeni Görev Ekleme (`POST /tasks`)
-![Görev Ekleme](./ScreenshotsVeri_Ekleme.png)
+![Görev Ekleme](./Screenshots/Veri_Ekleme.png)
 
 ### 2. Tüm Görevleri Listeleme (`GET /tasks`)
 ![Görev Listeleme](./Screenshots/Veri_Görüntüleme.png)
@@ -102,7 +102,7 @@ Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin
 ![Görev Detayı](./Screenshots/Görev_Detay.png)
 
 ### 4. Görev Güncelleme (`PUT / PATCH /tasks/:id`)
-![Görev Güncelleme](./Screenshots/Güncellem.png)
+![Görev Güncelleme](./Screenshots/Güncelleme.png)
 
 ### 5. Görev Silme (`DELETE /tasks/:id`)
 ![Görev Silme](./Screenshots/Silme.png)
