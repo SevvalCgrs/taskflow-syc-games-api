@@ -89,3 +89,20 @@ Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin
   "developer": ["Musa Kolcuk", "Şevval Yusra Çağraş"]
 }
 ```
+
+## Postman Test Ekran Görüntüleri
+
+### 1. Yeni Görev Ekleme (`POST /tasks`)
+![Görev Ekleme](./ScreenshotsVeri_Ekleme.png)
+
+### 2. Tüm Görevleri Listeleme (`GET /tasks`)
+![Görev Listeleme](./Screenshots/Veri_Görüntüleme.png)
+
+### 3. Görev Detayı Görüntüleme (`GET /tasks/:id`)
+![Görev Detayı](./Screenshots/Görev_Detay.png)
+
+### 4. Görev Güncelleme (`PUT / PATCH /tasks/:id`)
+![Görev Güncelleme](./Screenshots/Güncellem.png)
+
+### 5. Görev Silme (`DELETE /tasks/:id`)
+![Görev Silme](./Screenshots/Silme.png)
