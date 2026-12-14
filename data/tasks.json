@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Ana Karakter Zıplama ve Kombo Fizikleri",
+    "description": "Karakterin çift zıplama ve kılıç savurma animasyonlarının hitbox ayarlarının yapılması.",
+    "status": "in-progress",
+    "priority": "high",
+    "developer": "Musa Kolcuk",
+    "createdAt": "2026-11-20T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "1. Bölüm Orman Haritası Işıklandırması",
+    "description": "Gece atmosferi için sis efektleri ve dinamik gölgelerin sahneye eklenmesi.",
+    "status": "completed",
+    "priority": "medium",
+    "developer": "Şevval Yusra Çağraş",
+    "createdAt": "2026-11-22T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Boss Savaşı Epik Müzik Bestesi",
+    "description": "Bölüm sonu canavarı ile karşılaşıldığında devreye girecek orkestral müziğin hazırlanması.",
+    "status": "pending",
+    "priority": "low",
+    "developer": "Can Demir",
+    "createdAt": "2026-11-24T09:15:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Envanter ve Yetenek Ağacı Arayüz Tasarımı",
+    "description": "Oyuncunun ekipmanlarını ve özel güçlerini yöneteceği modern HUD ekranlarının çizilmesi.",
+    "status": "in-progress",
+    "priority": "high",
+    "developer": "Elif Şahin",
+    "createdAt": "2026-11-26T11:20:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Kayıt (Save/Load) Sistemi Hata Testleri",
+    "description": "Bölüm geçişlerinde oyuncu ilerlemesinin ve toplanan eşyaların kaybolma ihtimalinin test edilmesi.",
+    "status": "pending",
+    "priority": "high",
+    "developer": "Bedir Aslan",
+    "createdAt": "2026-11-28T16:45:00.000Z"
+  },
+  {
+    "id": 6,
+    "title": "Ana Düşman Karakteri 3D Modelleme ve Rigging",
+    "description": "Bölüm sonu canavarının yüksek çözünürlüklü 3D modelinin ve iskelet animasyonlarının hazırlanması.",
+    "status": "completed",
+    "priority": "medium",
+    "developer": "Mert Öztürk",
+    "createdAt": "2026-11-29T13:10:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Çok Oyunculu (Multiplayer) Lobi Sistemi",
+    "description": "Oyuncuların arkadaşlarını odaya davet edip eşleşebileceği sunucu altyapısının kurulması.",
+    "status": "pending",
+    "priority": "high",
+    "developer": [
+      "Musa Kolcuk",
+      "Şevval Yusra Çağraş"
+    ],
+    "createdAt": "2026-12-12T20:15:34.317Z"
+  }
+]
